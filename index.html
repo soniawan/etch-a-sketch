@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etch-a-Sketch</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Etch-a-Sketch</h1>
+    </header>
+
+    <div class="main">
+      <div class="settings">
+        <input type="color" class="color-panel" value="#0000000" />
+
+        <div class="buttons">
+          <button class="color-btn" onclick="setColor('color')">Color</button>
+          <button class="rainbow-btn" onclick="setColor('rainbow')">
+            Rainbow
+          </button>
+          <button class="eraser-btn" onclick="setColor('eraser')">
+            Eraser
+          </button>
+          <button class="clear-btn" onclick="setColor('clear')">Clear</button>
+          <button class="size-btn">Select Size</button>
+        </div>
+      </div>
+
+      <div class="grid"></div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
